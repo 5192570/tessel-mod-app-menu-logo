@@ -1,0 +1,19 @@
+{
+  "id": "app-menu-logo",
+  "name": "App menu logo",
+  "version": "0.1.0",
+  "description": "Shows a picture of your choice on the menu button instead of the Nobara logo.",
+  "author": "5192570",
+  "repository": "https://github.com/5192570/tessel-mod-app-menu-logo",
+  "license": "GPL-3.0-or-later",
+  "kind": "style",
+  "component": "tessel-dock",
+  "tessel": [
+    "0.1.0-53"
+  ],
+  "tessel_mods": "0.4.0",
+  "settings": {
+    "picture": {"type": "picture", "label": "Picture", "default": "four-squares.svg", "pictures": {"four-squares.svg": "Four squares"}}
+  },
+  "menu_logo": "{{picture}}"
+}
